@@ -1,0 +1,271 @@
+🏫 1. Présentation générale de Pronote
+
+Pronote est un environnement numérique de travail (ENT) scolaire complet utilisé par les collèges, lycées et universités pour la gestion de la vie scolaire.
+Il est accessible par les élèves, les parents, les professeurs et l’administration via une interface web ou application mobile.
+
+👤 2. Types de comptes et rôles
+🔹 Élève
+
+Consulte son emploi du temps, ses devoirs, ses notes, ses compétences, ses absences, etc.
+
+🔹 Parent
+
+Accède aux informations de son ou ses enfants : notes, retards, bulletins, messages.
+
+🔹 Professeur
+
+Gère ses cours, saisit les notes, absences, devoirs, messages, évaluations.
+
+🔹 Vie scolaire / Administration
+
+Gère tout le système : classes, emplois du temps, bulletins, absences, sanctions, etc.
+
+🧭 3. Structure générale (menu principal)
+
+Chaque rôle a un menu latéral ou supérieur avec des onglets.
+Voici toutes les rubriques possibles regroupées par thème 👇
+
+📚 4. Espace élève / parent
+🗓️ Accueil
+
+Vue d’ensemble : prochains cours, devoirs à rendre, dernières notes, messages récents.
+
+Calendrier rapide avec les jours de la semaine.
+
+Annonces de l’établissement.
+
+📅 Emploi du temps
+
+Visualisation hebdomadaire ou journalière.
+
+Détails de chaque cours : matière, salle, prof, horaires.
+
+Cours annulés ou déplacés affichés en couleur.
+
+🧾 Cahier de textes
+
+Liste des devoirs à faire, leçons à réviser, ressources partagées.
+
+Séparation par jour ou matière.
+
+Possibilité de cocher les devoirs faits.
+
+🧠 Notes et compétences
+
+Notes des contrôles, moyenne par matière.
+
+Moyenne de la classe.
+
+Graphiques comparatifs.
+
+Compétences (maîtrisée, en cours, non acquise).
+
+🧾 Bulletins / Livrets scolaires
+
+Bulletin trimestriel ou semestriel.
+
+Appréciations des professeurs.
+
+Moyenne générale.
+
+Position dans la classe.
+
+🧍 Absences et retards
+
+Historique des absences, justifiées ou non.
+
+Motifs, durée, justificatifs.
+
+Retards répétés signalés.
+
+Demandes de régularisation possibles.
+
+⚖️ Vie scolaire
+
+Sanctions et observations.
+
+Punitions, exclusions, rapports de comportement.
+
+Appréciations générales de la vie scolaire.
+
+🗣️ Messagerie interne
+
+Envoi et réception de messages entre :
+
+Élèves ↔ Professeurs
+
+Parents ↔ Administration
+
+Professeurs ↔ Vie scolaire
+
+Pièces jointes autorisées.
+
+Notifications des nouveaux messages.
+
+💻 Ressources et fichiers
+
+Documents partagés par les enseignants :
+
+PDF, images, cours, liens externes.
+
+Zone de dépôt de fichiers pour les devoirs à rendre.
+
+🧮 Compétences et évaluations
+
+Système par compétences (ex. socle commun).
+
+Évaluation sur différents critères : "A", "B", "C", "D".
+
+Graphique radar ou tableau.
+
+🎓 Orientation
+
+Fiches métiers, conseils d’orientation.
+
+Saisie des vœux pour le lycée ou études supérieures.
+
+Réponses des professeurs principaux.
+
+🗂️ Stages (si activé)
+
+Gestion du stage en entreprise :
+
+Lieu, tuteur, dates.
+
+Convention de stage.
+
+Rapport à déposer.
+
+Suivi du tuteur scolaire.
+
+💬 Informations / Actualités
+
+Messages du chef d’établissement.
+
+Informations sur les sorties scolaires, événements, réunions.
+
+Affichage des menus de la cantine.
+
+🍽️ Cantine (si activé)
+
+Consultation du solde de la carte de cantine.
+
+Rechargement du compte.
+
+Menus de la semaine.
+
+⚙️ Paramètres
+
+Modifier le mot de passe.
+
+Thème (clair/sombre).
+
+Langue.
+
+Notifications activées ou non.
+
+👩‍🏫 5. Espace professeur
+📋 Liste des classes et élèves
+
+Accès à toutes les classes enseignées.
+
+Fiches élèves (notes, absences, comportement).
+
+📆 Saisie du cahier de textes
+
+Ajouter les devoirs, leçons, fichiers, consignes.
+
+Planifier des évaluations.
+
+✏️ Saisie des notes
+
+Entrer les notes d’un contrôle.
+
+Choisir le coefficient et le barème.
+
+Calcul automatique des moyennes.
+
+🧩 Saisie des compétences
+
+Évaluer les compétences par élève.
+
+Rapports d’évolution.
+
+🚫 Absences
+
+Déclaration d’absence d’élèves en cours.
+
+Envoi automatique à la vie scolaire.
+
+💬 Communication
+
+Envoi de messages aux élèves ou parents.
+
+Publication d’informations sur le cahier de texte.
+
+🧾 Bulletins / Conseils de classe
+
+Préparation des bulletins.
+
+Saisie des appréciations.
+
+Participation au conseil de classe en ligne.
+
+📂 Documents
+
+Partage de ressources pédagogiques.
+
+Téléchargement de modèles d’évaluations.
+
+🏫 6. Administration / Vie scolaire
+👥 Gestion des comptes
+
+Création, suppression ou modification d’utilisateurs.
+
+Attribution des rôles (prof, parent, élève).
+
+📅 Emplois du temps
+
+Génération automatique ou manuelle des emplois du temps.
+
+Gestion des salles, des profs et des créneaux.
+
+🧾 Bulletins
+
+Validation et impression des bulletins scolaires.
+
+Archivage par trimestre ou année.
+
+📚 Absences et retards
+
+Suivi global de tous les élèves.
+
+Statistiques (taux d’absence, retards moyens).
+
+⚖️ Sanctions
+
+Création, suppression et suivi des punitions/sanctions.
+
+Rapports de comportement.
+
+📊 Statistiques
+
+Résultats des classes, moyennes générales.
+
+Évolution des absences.
+
+Statistiques sur les notes par matière ou par période.
+
+🧾 Documents officiels
+
+Édition des certificats de scolarité.
+
+Convocations.
+
+Relevés de notes.
+
+📢 Communication
+
+Publication d’annonces sur l’accueil de tous les utilisateurs.
+
+Envoi de mails collectifs.
